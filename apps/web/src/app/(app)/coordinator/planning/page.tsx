@@ -18,7 +18,9 @@ export default function CoordinatorPlanningPage() {
   return (
     <>
       <h1 className="text-3xl font-semibold">Planning des visites</h1>
-      <p className="mt-2 text-base text-muted">Planifiez et suivez les visites chez les apiculteurs.</p>
+      <p className="mt-2 text-base text-muted">
+        Planifiez et suivez les visites chez les apiculteurs.
+      </p>
       <StateBlock
         className="mt-6"
         kind="empty"

@@ -18,7 +18,9 @@ export default function ManagerComparePage() {
   return (
     <>
       <h1 className="text-3xl font-semibold">Comparer les sites</h1>
-      <p className="mt-2 text-base text-muted">Comparez la production et la santé des ruches entre sites.</p>
+      <p className="mt-2 text-base text-muted">
+        Comparez la production et la santé des ruches entre sites.
+      </p>
       <StateBlock
         className="mt-6"
         kind="empty"

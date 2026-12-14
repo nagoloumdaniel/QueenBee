@@ -77,9 +77,7 @@ export async function apiFetch<T>(path: string, opts: RequestOptions = {}): Prom
 
   if (!res.ok) {
     const problem = (await res.json().catch(() => null)) as ProblemDetails | null;
-    throw new ApiError(
-      problem ?? { title: "Erreur réseau ou serveur", status: res.status },
-    );
+    throw new ApiError(problem ?? { title: "Erreur réseau ou serveur", status: res.status });
   }
   if (res.status === 204) return undefined as T;
   return (await res.json()) as T;

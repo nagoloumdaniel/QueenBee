@@ -61,12 +61,10 @@ export default function LandingPage() {
       />
 
       <section className="mx-auto max-w-4xl px-4 py-16">
-        <h1 className="text-5xl font-semibold">
-          Des ruches suivies de près, même sans réseau
-        </h1>
+        <h1 className="text-5xl font-semibold">Des ruches suivies de près, même sans réseau</h1>
         <p className="mt-6 max-w-2xl text-xl">
-          QueenBee permet aux apiculteurs des coopératives de BeeAfrica de noter leurs visites
-          sur le terrain, de recevoir des alertes et de déclarer leurs récoltes, puis de tout
+          QueenBee permet aux apiculteurs des coopératives de BeeAfrica de noter leurs visites sur
+          le terrain, de recevoir des alertes et de déclarer leurs récoltes, puis de tout
           synchroniser dès que le réseau revient.
         </p>
         <div className="mt-8">

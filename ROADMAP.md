@@ -579,7 +579,7 @@ flowchart LR
   P --> ST[Deploy staging Ansible]
   ST --> E2E[E2E Playwright + contrat Schemathesis + k6 smoke]
   E2E --> G{Approbation manuelle}
-  G --> PI[Site pilote] --> ALL[Sites 2..8] 
+  G --> PI[Site pilote] --> ALL[Sites 2..8]
   PI -. échec .-> RB[Rollback auto]
 ```
 Porte : échec si vuln critique/haute non acceptée, couverture < 80 %, E2E rouge. Chaque déploiement écrit dans `deployment` (KPI > 95 %). Rollback testé avant tout déploiement site.

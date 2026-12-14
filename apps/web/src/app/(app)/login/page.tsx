@@ -20,7 +20,9 @@ export default function LoginPage() {
   return (
     <div className="mx-auto max-w-md">
       <h1 className="text-3xl font-semibold">Connexion</h1>
-      <p className="mt-2 text-base text-muted">Entrez vos identifiants pour accéder à votre espace.</p>
+      <p className="mt-2 text-base text-muted">
+        Entrez vos identifiants pour accéder à votre espace.
+      </p>
 
       {/* TODO(KAN-xxx) : transformer en composant client avec gestion d'erreur et de chargement */}
       <form className="mt-6 space-y-4" method="post" aria-describedby="login-aide" noValidate>
@@ -51,8 +53,8 @@ export default function LoginPage() {
           />
         </div>
         <p id="login-aide" className="text-sm text-muted">
-          Les coordinateurs, gestionnaires et administrateurs devront ensuite saisir un code à
-          usage unique.
+          Les coordinateurs, gestionnaires et administrateurs devront ensuite saisir un code à usage
+          unique.
         </p>
         <button
           type="submit"
