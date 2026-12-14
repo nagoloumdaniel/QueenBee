@@ -45,11 +45,25 @@ Types : `feat`, `fix`, `refactor`, `test`, `docs`, `chore`, `ci`, `perf`.
 - Logs JSON structurés avec `trace_id`, sans PII. Config par variables d'environnement (12-factor).
 - Textes et commentaires en **français**, identifiants en **anglais**.
 
+
 ## Hooks locaux
+
+Les hooks vérifient chaque commit : format du code et absence de secrets.
+
+Installation (une fois par clone), une commande par ligne :
 ```bash
-pip install pre-commit && pre-commit install
+pip install pre-commit
+pre-commit install
+pre-commit run --all-files
 ```
-Hooks : ruff, black, gitleaks, prettier, end-of-file-fixer, trailing-whitespace, check-yaml.
+Sous Windows, si `pre-commit` n'est pas reconnu, remplacer `pre-commit` par `python -m pre_commit`.
+
+Hooks : ruff, black, prettier, gitleaks, end-of-file-fixer, trailing-whitespace, check-yaml, check-json, check-added-large-files.
+
+### Lire un échec
+- Chaque hook affiche `Passed`, `Skipped` ou `Failed`. Un seul `Failed` bloque le commit.
+- `Failed` + « files were modified by this hook » (prettier, black, ruff, fins de ligne) : le fichier a été corrigé tout seul. Faire `git add` puis recommiter.
+- `Failed` sur **Detect hardcoded secrets** (gitleaks) : un secret est dans le commit. Le retirer du fichier, le mettre dans `.env` (non versionné), puis recommiter. Ne jamais contourner avec `--no-verify`.
 
 ## Temps et blocages
 Chaque ticket a un temps max. À 80 % sans avancée : commenter. À 100 % : STOP, pousser la branche WIP en PR draft et passer le ticket en « bloqué » ou le découper.
