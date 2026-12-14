@@ -18,7 +18,9 @@ export default function AdminCyberPage() {
   return (
     <>
       <h1 className="text-3xl font-semibold">Sécurité</h1>
-      <p className="mt-2 text-base text-muted">Journaux d&apos;audit et événements d&apos;intégrité des capteurs.</p>
+      <p className="mt-2 text-base text-muted">
+        Journaux d&apos;audit et événements d&apos;intégrité des capteurs.
+      </p>
       <StateBlock
         className="mt-6"
         kind="empty"

@@ -18,7 +18,9 @@ export default function AdminDevopsPage() {
   return (
     <>
       <h1 className="text-3xl font-semibold">Déploiements</h1>
-      <p className="mt-2 text-base text-muted">Suivez les mises en ligne et l&apos;état des files de synchronisation.</p>
+      <p className="mt-2 text-base text-muted">
+        Suivez les mises en ligne et l&apos;état des files de synchronisation.
+      </p>
       <StateBlock
         className="mt-6"
         kind="empty"

@@ -18,7 +18,9 @@ export default function AdminThresholdsPage() {
   return (
     <>
       <h1 className="text-3xl font-semibold">Seuils d&apos;alerte</h1>
-      <p className="mt-2 text-base text-muted">Réglez à partir de quand une alerte se déclenche, site par site.</p>
+      <p className="mt-2 text-base text-muted">
+        Réglez à partir de quand une alerte se déclenche, site par site.
+      </p>
       <StateBlock
         className="mt-6"
         kind="empty"

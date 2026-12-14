@@ -37,7 +37,9 @@ export function isPrivatePath(pathname: string): boolean {
 
 /** Vrai si `role` peut ouvrir `pathname`. Refus par défaut pour une zone protégée. */
 export function canAccess(role: Role | null, pathname: string): boolean {
-  const rule = ROUTE_RULES.find((r) => pathname === r.prefix || pathname.startsWith(`${r.prefix}/`));
+  const rule = ROUTE_RULES.find(
+    (r) => pathname === r.prefix || pathname.startsWith(`${r.prefix}/`),
+  );
   if (!rule) return true; // chemin public ou /login
   return role !== null && rule.roles.includes(role);
 }
