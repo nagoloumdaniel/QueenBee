@@ -38,6 +38,7 @@ Faisabilité de l'industrialisation DevOps de la plateforme de BeeAfrica (3 pays
 ## Où trouver la matière dans ce dépôt
 - `docs/project/risk-register.md` : matrice des risques R1 à R8 (annexe).
 - `ROADMAP.md` §4.1 (cadrage, budget, KPI) et §4.2 (étude de faisabilité : besoins, contraintes, ROI).
+- `docs/dossier/bloc1/annexes/A3-roi.md` : ROI chiffré, hypothèses et limites (annexe A3).
 - `docs/compliance/` : contraintes légales (RGPD).
 - `docs/project/decision-log.md` : décision conditionnelle.
 
