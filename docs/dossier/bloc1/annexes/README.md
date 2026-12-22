@@ -7,7 +7,7 @@
 |----|----------|---------------------|------------------|
 | A1 | Recueil de besoins / compte rendu d'entretiens | Méthode de recueil identifiable | 2 |
 | A2 | Matrice des risques | Niveau de risque estimé et mesures | 2 |
-| A3 | Hypothèses et calcul du retour sur investissement | Faisabilité économique chiffrée | 2 |
+| A3 | [Hypothèses et calcul du retour sur investissement](A3-roi.md) | Faisabilité économique chiffrée | 2 |
 | A4 | Plan de veille | Veille pensée pour le projet | 3 |
 | A5 | Comptes rendus de veille (dont 1 FR sur sources EN) | Analyse -> décision ; anglais technique | 3, 9 |
 | A6 | Tableau comparatif de solutions / concurrents | Comparaison argumentée | 3 |
